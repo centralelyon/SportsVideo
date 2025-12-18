@@ -1,6 +1,33 @@
 # SportsVideo
 
-This repository presents a Benchmark open to the Research community which consists of a series of six multimedia tasks on table tennis. The first four tasks are related to image and video analysis, the fifth to sound analysis and the last one to textual information extraction. Those tasks have been identified and designed to be as independent. If combined, they can provide a more complete analysis of sports videos for both performance and tactical analysis. 
+This repository presents a benchmark open to the Research community which consists of a series of six multimedia tasks on table tennis. The first four tasks are related to image and video analysis, the fifth to sound analysis and the last one to textual information extraction. Those tasks have been identified and designed to be as independent. If combined, they can provide a more complete analysis of sports videos for both performance and tactical analysis. 
+
+To cite this work, please use the following BibTeX entry:
+
+```
+@inproceedings{erades:hal-04490839,
+  TITLE = {{SportsVideo: A Multimedia Dataset for Sports Event and Position Detection in Table Tennis and Swimming}},
+  AUTHOR = {Erades, Aymeric and Martin, Pierre-Etienne and Vuillemot, Romain and Mansencal, Boris and P{\'e}teri, Renaud and Morlier, Julien and Duffner, Stefan and Benois-Pineau, Jenny},
+  URL = {https://hal.science/hal-04490839},
+  BOOKTITLE = {{CEUR Workshop Proceedings}},
+  ADDRESS = {Amsterdam, Netherlands},
+  YEAR = {2024},
+  MONTH = Feb,
+  PDF = {https://hal.science/hal-04490839v1/file/_MediaEval23__Overview_paper.pdf},
+  HAL_ID = {hal-04490839},
+  HAL_VERSION = {v1},
+}
+```
+
+or the following:
+
+```
+Aymeric Erades, Pierre-Etienne Martin, Romain Vuillemot, Boris Mansencal, Renaud Péteri, Julien Morlier, Stefan Duffner, Jenny Benois-Pineau. **SportsVideo: A Multimedia Dataset for Sports Event and Position Detection in Table Tennis and Swimming.** In MediaEval 2023 Workshop collocated with MMM 2024, Feb 2024, Amsterdam, Netherlands
+```
+
+
+
+## Tasks Overview
 
 **Task 1 - Position** Detection The main information in sports is related to the positions of players in videos featuring different numbers of sides around a table tennis table (seen from various angles). For this task we provide a dataset to detect bounding boxes of 2 or 4 (depending on whether single or double) of identified players. For this task we provide a total of 50 videos.
 
